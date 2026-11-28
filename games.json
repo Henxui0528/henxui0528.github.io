@@ -1,6 +1,90 @@
 {
   "games": [
     {
+      "id": "com.henxui.cotuong",
+      "name": {
+        "vi": "Cờ Tướng Henxui",
+        "en": "Xiangqi Henxui"
+      },
+      "tagline": {
+        "vi": "Đánh cờ tướng offline với máy 4 cấp độ hoặc đấu 2 người cùng Wi-Fi.",
+        "en": "Play offline Xiangqi (Chinese Chess) vs 4 bot levels or 2 players on Wi-Fi."
+      },
+      "icon": "https://play-lh.googleusercontent.com/pRrzuSME3ds8k46FTXTQRMrFRwa1g5-DxSwgXoHUx3LIq5rtR5V4OCdkljylMMipoVtDjg5646pObFk-HYxGZQ=s256"
+    },
+    {
+      "id": "com.henxui.vietnamquehuongtoi",
+      "name": {
+        "vi": "Việt Nam quê hương tôi",
+        "en": "Vietnam, My Homeland Farm"
+      },
+      "tagline": {
+        "vi": "Trồng trọt, nấu món miền Tây, lái xe tải qua phà. Chơi nhẹ nhàng, không cần mạng",
+        "en": "Farm, cook Mekong Delta dishes, truck goods by ferry. Relaxing and offline."
+      },
+      "icon": "https://play-lh.googleusercontent.com/khOBwfQ_uOT17p3iYt66GZl2xDpAHFDO2Y2x1xlWPCr1VEDHUJiCstwlMZl1kDKDJ3GBonsCeWFWaIepq3Tz=s256"
+    },
+    {
+      "id": "com.henxui.caukhi",
+      "name": {
+        "vi": "Cầu Khỉ Miền Tây",
+        "en": "Monkey Bridge"
+      },
+      "tagline": {
+        "vi": "Giữ để tre dài ra, thả để bắc cầu khỉ qua sông. Chơi một tay.",
+        "en": "Hold to grow bamboo, release to bridge the river. One-tap play."
+      },
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ-aiZbEDnSOPMY8hsioFEGLJamRZaHL4jRdo4URgKTfEtPW1zJ0zjbFcIyo6tsy8EmKmesQGd5wHb1IsC2m3gby1Wt5NE=s256"
+    },
+    {
+      "id": "com.henxui.phom",
+      "name": {
+        "vi": "Phỏm (Tá lả)",
+        "en": "Phom (Ta La)"
+      },
+      "tagline": {
+        "vi": "Đánh bài Phỏm offline với 3 máy, chơi nhóm Wi-Fi và chế độ Bựa 18 kỹ năng.",
+        "en": "Offline Phom (Ta la) card game: Wi-Fi group play and 18-skill Silly Edition."
+      },
+      "icon": "https://play-lh.googleusercontent.com/USFxkzFDbdmuyrtlrP6ASO3arHf88BUAM4JMeCLyEmOIk45A8mOLd8Q0xapFhtdIf2OvexoN-c8MWPsPbCnKcA=s256"
+    },
+    {
+      "id": "com.henxui.mientayrivercrowd",
+      "name": {
+        "vi": "Đám đông bên bờ Sông",
+        "en": "River Crowd: Mekong Docks"
+      },
+      "tagline": {
+        "vi": "Giải đố xuồng ghe miền Tây: chạm xuồng ra bến, xếp đủ khách, rời bến.",
+        "en": "Offline Mekong boat puzzle: tap boats to the dock, fill them, send them off."
+      },
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYh1jYDAiI3ZciC1Ht_wQFwTXARx7PHCnh98jd3LJulLJxFUixpftX82h_NvwlJ5SuWPjY0RSBiCgMw_R7YNhRUEGTxJD-S=s256"
+    },
+    {
+      "id": "com.henxui.maubinh",
+      "name": {
+        "vi": "Mậu Binh - Xập Xám",
+        "en": "Mau Binh - 13 Card Game"
+      },
+      "tagline": {
+        "vi": "Mậu Binh Xập Xám offline: 36 màn, chơi với máy hoặc nhóm qua Wi-Fi.",
+        "en": "Mau Binh 13-card Chinese poker: 36 levels, vs bots or friends on Wi-Fi."
+      },
+      "icon": "https://play-lh.googleusercontent.com/RAsrY16D6vyPc394iGQIFWUQyuwLmJftE5Bf5Ex0uAV-xRveKecMc5n8TlrqztCNhPd1HjduoaUugsO5oWxg=s256"
+    },
+    {
+      "id": "com.henxui.doimau",
+      "name": {
+        "vi": "Đổi Màu - Bài Hết Sạch",
+        "en": "Color Swap Card Game"
+      },
+      "tagline": {
+        "vi": "Bài đổi màu: đánh hết bài trước, chơi với máy hoặc nhóm 8 người qua Wi-Fi.",
+        "en": "Match colors, empty your hand first. Play bots or 8 friends on local Wi-Fi."
+      },
+      "icon": "https://play-lh.googleusercontent.com/TH0ynoO-OzUbRvzlaGqbBzgqYElH1WGWe0GnYBcfXvDIXAH7tQE-HQCcU3IqMRJui4rw23XyLFPjw7Ulz703=s256"
+    },
+    {
       "id": "com.henxui.covua",
       "name": {
         "vi": "Cờ Vua Henxui",
@@ -15,14 +99,26 @@
     {
       "id": "com.henxui.gachbongxep",
       "name": {
-        "vi": "Xếp Gạch Bông",
-        "en": "Xếp Gạch Bông"
+        "vi": "Gạch Bông Xếp",
+        "en": "Tile Bloom Puzzle"
       },
       "tagline": {
         "vi": "Xếp gạch bông xưa vào lưới, xoá hàng cột, đổi nền nhà xưa tuỳ thích.",
-        "en": "Arrange the old patterned tiles in a grid, remove the rows of columns, and change the old floor as you like."
+        "en": "Block puzzle with old-house floor tiles. Clear rows, change themes."
       },
-      "icon": "https://play-lh.googleusercontent.com/CXVj2FfX15mVLbizANrKcT0OwJ7u3-spjF4KfIf-OQNihpByf947RjRFRycdTvMgr5L3rgHN2I59PrU_gfny5FQ=s256"
+      "icon": "https://play-lh.googleusercontent.com/lG-u5FFoIn3yjuW3a5YEzlqUo6kXZNMCo3OxfjKNjDTbkKmjxncPpl88jQPIaMrdCNxURdK5Zq71G-3KjUWtjQ=s256"
+    },
+    {
+      "id": "com.henxui.godayden",
+      "name": {
+        "vi": "Gỡ Dây Đèn",
+        "en": "Lantern String Untangle"
+      },
+      "tagline": {
+        "vi": "Chạm dây đèn lồng để trượt ra khỏi bảng, không để bị chắn. Chơi offline.",
+        "en": "Tap lantern strings to slide them off the board without being blocked."
+      },
+      "icon": "https://play-lh.googleusercontent.com/nszJwI7N8ez8c0ldRGqkMN1mWMFw2SUDUT4A9A77tlxN1Zsp2PFV25k9TwZ4c9JD41-r3JnEN_yQVYgdIDkAQ1w=s256"
     },
     {
       "id": "com.henxui.game2048",
