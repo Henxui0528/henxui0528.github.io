@@ -1,6 +1,18 @@
 {
   "games": [
     {
+      "id": "com.henxui.socanlua",
+      "name": {
+        "vi": "Sổ Cân Lúa",
+        "en": "Rice Scale Log"
+      },
+      "tagline": {
+        "vi": "Ghi cân bao lúa to rõ ngoài đồng, tự trừ bì tạp chất và tính tiền offline.",
+        "en": "Large-button offline rice bag weighing log with tare, impurity and totals."
+      },
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYLexADZmla8x6_Il7uj8MHGEhgv0FQAiX_YPBNxuy47iIpzqgIpTJMZI7n510Trf2bbtSbk9rWmUL7IgsyOAW0RTamXFI=s256"
+    },
+    {
       "id": "com.henxui.cotuong",
       "name": {
         "vi": "Cờ Tướng Henxui",
@@ -22,7 +34,7 @@
         "vi": "Trồng trọt, nấu món miền Tây, lái xe tải qua phà. Chơi nhẹ nhàng, không cần mạng",
         "en": "Farm, cook Mekong Delta dishes, truck goods by ferry. Relaxing and offline."
       },
-      "icon": "https://play-lh.googleusercontent.com/khOBwfQ_uOT17p3iYt66GZl2xDpAHFDO2Y2x1xlWPCr1VEDHUJiCstwlMZl1kDKDJ3GBonsCeWFWaIepq3Tz=s256"
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYzKySk7WLv3MoiUEBzSRbU0yVr-OfwZaUxE5Oix6hZMKOaCcRvrdNT888UPbl5pHMTGTHu9Pd_MaOUiiGKR6VgXdYaRXY=s256"
     },
     {
       "id": "com.henxui.caukhi",
@@ -82,7 +94,7 @@
         "vi": "Bài đổi màu: đánh hết bài trước, chơi với máy hoặc nhóm 8 người qua Wi-Fi.",
         "en": "Match colors, empty your hand first. Play bots or 8 friends on local Wi-Fi."
       },
-      "icon": "https://play-lh.googleusercontent.com/TH0ynoO-OzUbRvzlaGqbBzgqYElH1WGWe0GnYBcfXvDIXAH7tQE-HQCcU3IqMRJui4rw23XyLFPjw7Ulz703=s256"
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY__ATLNpGz3MVwbCqwBK3T0WXw-zw4IbZ1JSgIcXCrZf5vyKRbN8qU0zFtGz-62FFslcu44bG_awEf0U-8uDEFxDw2WBA=s256"
     },
     {
       "id": "com.henxui.covua",
@@ -94,7 +106,7 @@
         "vi": "Cờ vua đấu với máy 4 mức hoặc với bạn cùng Wi-Fi, không cần Internet",
         "en": "Play chess vs the bot or a friend on the same Wi-Fi, no Internet needed"
       },
-      "icon": "https://play-lh.googleusercontent.com/uRhFoljLBxgKz1-n_0XPyHY78mx7E9lCbMiAVs3SZKm31s3_tdF4bIUtGP47z1RGGpC3v3g6QAzdoJB07Jtj9KQ=s256"
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphazIdsbIDdyx-xV6jTG0eouMMtl77SydpFL3PdLhYNvNlnqtZZtlvdIw2txmTwk2AFBfGzSxCUNA5q8sULwZiU3JtkdDsnk=s256"
     },
     {
       "id": "com.henxui.gachbongxep",
@@ -106,7 +118,7 @@
         "vi": "Xếp gạch bông xưa vào lưới, xoá hàng cột, đổi nền nhà xưa tuỳ thích.",
         "en": "Block puzzle with old-house floor tiles. Clear rows, change themes."
       },
-      "icon": "https://play-lh.googleusercontent.com/lG-u5FFoIn3yjuW3a5YEzlqUo6kXZNMCo3OxfjKNjDTbkKmjxncPpl88jQPIaMrdCNxURdK5Zq71G-3KjUWtjQ=s256"
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb__ZdxVMPdXT-ypjmXocumb2XyvfKrLRdhmqZxT5g1LrlGwxOJL_kACR9L_Au8xiZPysBs-SwhRVczR3-cA36CtP1E3vQ=s256"
     },
     {
       "id": "com.henxui.godayden",
