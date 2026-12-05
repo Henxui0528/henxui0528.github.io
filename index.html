@@ -1,4 +1,449 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Henxui Games</title>
-<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:24px 16px;line-height:1.6;color:#222;background:#fafafa}@media (prefers-color-scheme:dark){body{background:#121212;color:#e6e6e6}a{color:#8ab4f8}}</style></head>
-<body><h1>Henxui Games</h1><p>Trò chơi mini của nhà phát triển Henxui trên Google Play.</p>
-<p><a href="privacy/">Chính sách quyền riêng tư / Privacy Policy</a></p><p>Liên hệ: <a href="mailto:minigamevuive@gmail.com">minigamevuive@gmail.com</a></p></body></html>
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Henxui — Games &amp; Apps</title>
+  <meta name="description" content="Trò chơi dân gian, giải đố offline và ứng dụng tiện ích của nhà phát triển Henxui trên Google Play &amp; App Store.">
+  <style>
+    :root {
+      --bg: #f7f4ee;
+      --surface: #ffffff;
+      --surface-2: #efeae0;
+      --text: #1f1d1a;
+      --muted: #665f55;
+      --border: #e3dcd0;
+      --accent: #d9653b;
+      --accent-soft: #fdebe4;
+      --app-badge: #1e6b52;
+      --app-soft: #e3f4ed;
+      --shadow: 0 6px 20px rgba(31, 29, 26, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141311;
+        --surface: #1e1c19;
+        --surface-2: #282520;
+        --text: #f2ede4;
+        --muted: #aba396;
+        --border: #332f29;
+        --accent: #f0835a;
+        --accent-soft: #3a231b;
+        --app-badge: #5bd1a5;
+        --app-soft: #173329;
+        --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+    }
+    .brand h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+    .brand p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 600px;
+    }
+    .top-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+    .btn:hover { transform: translateY(-1px); border-color: var(--accent); }
+    .btn.primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 24px 0 8px;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tab {
+      padding: 8px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .search {
+      padding: 9px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.92rem;
+      min-width: 220px;
+    }
+    section {
+      margin-top: 28px;
+    }
+    .sec-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .sec-head h2 {
+      margin: 0;
+      font-size: 1.25rem;
+    }
+    .count {
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+    }
+    .card-top {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: var(--surface-2);
+    }
+    .card-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+    .card h3 {
+      margin: 0;
+      font-size: 1.04rem;
+      line-height: 1.3;
+    }
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .badge.game { background: var(--accent-soft); color: var(--accent); }
+    .badge.app { background: var(--app-soft); color: var(--app-badge); }
+    .tagline {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .card-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .store-btn {
+      flex: 1;
+      text-align: center;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .store-btn:hover { border-color: var(--accent); }
+    .empty {
+      padding: 28px;
+      text-align: center;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 16px;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a { text-decoration: underline; text-underline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1 id="hero-title">Henxui — Games &amp; Apps</h1>
+        <p id="hero-sub">Trò chơi offline nhẹ nhàng &amp; ứng dụng tiện ích thiết thực trên Google Play và App Store.</p>
+      </div>
+      <div class="top-actions">
+        <button class="btn" id="lang-btn" type="button">EN / VI</button>
+        <a class="btn primary" href="https://play.google.com/store/apps/dev?id=5368551620364828884" target="_blank" rel="noopener" id="play-dev-btn">Google Play</a>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-filter="all" id="tab-all">Tất cả</button>
+        <button class="tab" data-filter="game" id="tab-game">Trò chơi (Games)</button>
+        <button class="tab" data-filter="app" id="tab-app">Ứng dụng (Apps)</button>
+      </div>
+      <input class="search" id="search" type="search" placeholder="Tìm tên game hoặc ứng dụng...">
+    </div>
+
+    <main id="content">
+      <div class="empty" id="loading">Đang tải danh sách sản phẩm...</div>
+    </main>
+
+    <footer>
+      <div>
+        <a href="privacy/" id="privacy-link">Chính sách quyền riêng tư / Privacy Policy</a>
+      </div>
+      <div>
+        <span id="contact-label">Liên hệ</span>: <a href="mailto:minigamevuive@gmail.com">minigamevuive@gmail.com</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const I18N = {
+      vi: {
+        sub: "Trò chơi offline nhẹ nhàng & ứng dụng tiện ích thiết thực trên Google Play và App Store.",
+        playDev: "Trang Google Play",
+        tabAll: "Tất cả",
+        tabGame: "Trò chơi (Games)",
+        tabApp: "Ứng dụng (Apps)",
+        search: "Tìm tên game hoặc ứng dụng...",
+        secGames: "Trò chơi (Games)",
+        secApps: "Ứng dụng & Tiện ích (Apps)",
+        badgeGame: "Trò chơi",
+        badgeApp: "Ứng dụng",
+        getPlay: "Google Play",
+        getIos: "App Store",
+        empty: "Không tìm thấy sản phẩm phù hợp.",
+        privacy: "Chính sách quyền riêng tư",
+        contact: "Liên hệ"
+      },
+      en: {
+        sub: "Lightweight offline games & practical everyday utility apps on Google Play and the App Store.",
+        playDev: "Google Play Store",
+        tabAll: "All",
+        tabGame: "Games",
+        tabApp: "Apps & Utilities",
+        search: "Search games or apps...",
+        secGames: "Games",
+        secApps: "Apps & Utilities",
+        badgeGame: "Game",
+        badgeApp: "App",
+        getPlay: "Google Play",
+        getIos: "App Store",
+        empty: "No matching games or apps found.",
+        privacy: "Privacy Policy",
+        contact: "Contact"
+      }
+    };
+
+    let lang = (navigator.language || "vi").toLowerCase().startsWith("vi") ? "vi" : "en";
+    let filter = "all";
+    let query = "";
+    let items = [];
+
+    function esc(s) {
+      return String(s || "").replace(/[&<>"']/g, c => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;"
+      }[c]));
+    }
+
+    function pick(obj, key) {
+      if (!obj) return "";
+      if (typeof obj === "string") return obj;
+      return obj[key] || obj.vi || obj.en || "";
+    }
+
+    function applyLabels() {
+      const t = I18N[lang];
+      document.documentElement.lang = lang;
+      document.getElementById("hero-sub").textContent = t.sub;
+      document.getElementById("play-dev-btn").textContent = t.playDev;
+      document.getElementById("tab-all").textContent = t.tabAll;
+      document.getElementById("tab-game").textContent = t.tabGame;
+      document.getElementById("tab-app").textContent = t.tabApp;
+      document.getElementById("search").placeholder = t.search;
+      document.getElementById("privacy-link").textContent = t.privacy;
+      document.getElementById("contact-label").textContent = t.contact;
+      document.getElementById("lang-btn").textContent = lang === "vi" ? "English" : "Tiếng Việt";
+    }
+
+    function renderCard(item) {
+      const t = I18N[lang];
+      const isApp = (item.type || "game").toLowerCase() === "app";
+      const name = pick(item.name, lang);
+      const tagline = pick(item.tagline, lang);
+      const playUrl = "https://play.google.com/store/apps/details?id=" + encodeURIComponent(item.id);
+      const iosBtn = item.ios_id
+        ? `<a class="store-btn" href="https://apps.apple.com/app/id${encodeURIComponent(item.ios_id)}" target="_blank" rel="noopener">${esc(t.getIos)}</a>`
+        : "";
+      const iconHtml = item.icon
+        ? `<img class="icon" src="${esc(item.icon)}" alt="${esc(name)}" loading="lazy">`
+        : `<div class="icon"></div>`;
+      return `
+        <article class="card">
+          <div class="card-top">
+            ${iconHtml}
+            <div>
+              <div class="card-title-row">
+                <h3>${esc(name)}</h3>
+                <span class="badge ${isApp ? "app" : "game"}">${esc(isApp ? t.badgeApp : t.badgeGame)}</span>
+              </div>
+              <p class="tagline">${esc(tagline)}</p>
+            </div>
+          </div>
+          <div class="card-links">
+            <a class="store-btn" href="${playUrl}" target="_blank" rel="noopener">${esc(t.getPlay)}</a>
+            ${iosBtn}
+          </div>
+        </article>`;
+    }
+
+    function renderSection(title, list) {
+      if (!list.length) return "";
+      return `
+        <section>
+          <div class="sec-head">
+            <h2>${esc(title)}</h2>
+            <span class="count">${list.length}</span>
+          </div>
+          <div class="grid">${list.map(renderCard).join("")}</div>
+        </section>`;
+    }
+
+    function render() {
+      const t = I18N[lang];
+      const q = query.trim().toLowerCase();
+      const filtered = items.filter(it => {
+        const type = (it.type || "game").toLowerCase() === "app" ? "app" : "game";
+        if (filter !== "all" && type !== filter) return false;
+        if (!q) return true;
+        const hay = `${pick(it.name, "vi")} ${pick(it.name, "en")} ${pick(it.tagline, "vi")} ${pick(it.tagline, "en")} ${it.id}`.toLowerCase();
+        return hay.includes(q);
+      });
+
+      const games = filtered.filter(it => (it.type || "game").toLowerCase() !== "app");
+      const apps = filtered.filter(it => (it.type || "game").toLowerCase() === "app");
+
+      const html = (filter === "app" ? "" : renderSection(t.secGames, games))
+                 + (filter === "game" ? "" : renderSection(t.secApps, apps));
+      document.getElementById("content").innerHTML = html || `<div class="empty">${esc(t.empty)}</div>`;
+    }
+
+    document.getElementById("lang-btn").addEventListener("click", () => {
+      lang = lang === "vi" ? "en" : "vi";
+      applyLabels();
+      render();
+    });
+
+    document.querySelectorAll(".tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        filter = btn.dataset.filter;
+        render();
+      });
+    });
+
+    document.getElementById("search").addEventListener("input", e => {
+      query = e.target.value;
+      render();
+    });
+
+    applyLabels();
+    fetch("games.json?v=" + Math.floor(Date.now() / 300000))
+      .then(r => r.json())
+      .then(data => {
+        items = Array.isArray(data.games) ? data.games : [];
+        render();
+      })
+      .catch(() => {
+        document.getElementById("content").innerHTML = `<div class="empty">${esc(I18N[lang].empty)}</div>`;
+      });
+  </script>
+</body>
+</html>

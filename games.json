@@ -1,110 +1,132 @@
 {
   "games": [
     {
+      "id": "com.henxui.uscitizenship",
+      "type": "app",
+      "name": {
+        "vi": "Ôn Thi Quốc Tịch Mỹ 2026",
+        "en": "US Citizenship Test 2026"
+      },
+      "tagline": {
+        "vi": "Đủ bộ 100 câu (2008) & 128 câu mới (2025/2026), luyện phỏng vấn N-400 & Đọc Viết",
+        "en": "100 & 128 Civics Questions, N-400 Oral Interview, Reading, Writing & State Info"
+      },
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbpq2KEnMG1PrUbjXey8O5f2mJl8T2jUggM_WlMYCfoXf7DMhy1QqBL1oPRPSLw_7rieUeknQ08oI64wRYtLGDpqhhAY4Qa=s256"
+    },
+    {
       "id": "com.henxui.socanlua",
+      "type": "app",
       "name": {
         "vi": "Sổ Cân Lúa",
         "en": "Rice Scale Log"
       },
       "tagline": {
-        "vi": "Ghi cân bao lúa to rõ ngoài đồng, tự trừ bì tạp chất và tính tiền offline.",
+        "vi": "Ghi cân bao lúa to rõ ngoài đồng, tự trừ bì, tạp chất và tính tiền offline.",
         "en": "Large-button offline rice bag weighing log with tare, impurity and totals."
       },
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYLexADZmla8x6_Il7uj8MHGEhgv0FQAiX_YPBNxuy47iIpzqgIpTJMZI7n510Trf2bbtSbk9rWmUL7IgsyOAW0RTamXFI=s256"
     },
     {
       "id": "com.henxui.cotuong",
+      "type": "game",
       "name": {
-        "vi": "Cờ Tướng Henxui",
-        "en": "Xiangqi Henxui"
+        "vi": "Cờ Tướng Offline - Đấu 2 Người",
+        "en": "Xiangqi: Chinese Chess Offline"
       },
       "tagline": {
-        "vi": "Đánh cờ tướng offline với máy 4 cấp độ hoặc đấu 2 người cùng Wi-Fi.",
-        "en": "Play offline Xiangqi (Chinese Chess) vs 4 bot levels or 2 players on Wi-Fi."
+        "vi": "Đánh cờ tướng offline với máy 4 cấp độ hoặc đấu 2 người cùng Wi-Fi, không mạng.",
+        "en": "Play offline Xiangqi (Chinese Chess) vs 4 bot levels or 2 players on local Wi-Fi"
       },
       "icon": "https://play-lh.googleusercontent.com/pRrzuSME3ds8k46FTXTQRMrFRwa1g5-DxSwgXoHUx3LIq5rtR5V4OCdkljylMMipoVtDjg5646pObFk-HYxGZQ=s256"
     },
     {
       "id": "com.henxui.vietnamquehuongtoi",
+      "type": "game",
       "name": {
-        "vi": "Việt Nam quê hương tôi",
-        "en": "Vietnam, My Homeland Farm"
+        "vi": "Việt Nam Quê Hương - Nông Trại",
+        "en": "Vietnam Homeland: Offline Farm"
       },
       "tagline": {
-        "vi": "Trồng trọt, nấu món miền Tây, lái xe tải qua phà. Chơi nhẹ nhàng, không cần mạng",
-        "en": "Farm, cook Mekong Delta dishes, truck goods by ferry. Relaxing and offline."
+        "vi": "Trồng trọt, nấu món miền Tây, lái xe tải qua phà. Game nông trại offline nhẹ.",
+        "en": "Cozy Mekong Delta farm game: grow crops, cook dishes, drive ferries. Offline!"
       },
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYzKySk7WLv3MoiUEBzSRbU0yVr-OfwZaUxE5Oix6hZMKOaCcRvrdNT888UPbl5pHMTGTHu9Pd_MaOUiiGKR6VgXdYaRXY=s256"
     },
     {
       "id": "com.henxui.caukhi",
+      "type": "game",
       "name": {
-        "vi": "Cầu Khỉ Miền Tây",
-        "en": "Monkey Bridge"
+        "vi": "Cầu Khỉ Miền Tây - Offline",
+        "en": "Monkey Bridge: River Arcade"
       },
       "tagline": {
-        "vi": "Giữ để tre dài ra, thả để bắc cầu khỉ qua sông. Chơi một tay.",
-        "en": "Hold to grow bamboo, release to bridge the river. One-tap play."
+        "vi": "Giữ để tre dài ra, thả để bắc cầu khỉ qua sông né cá sấu. Chơi một tay offline.",
+        "en": "Hold to grow bamboo, release to cross the Mekong river. Fun one-tap offline game"
       },
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ-aiZbEDnSOPMY8hsioFEGLJamRZaHL4jRdo4URgKTfEtPW1zJ0zjbFcIyo6tsy8EmKmesQGd5wHb1IsC2m3gby1Wt5NE=s256"
     },
     {
       "id": "com.henxui.phom",
+      "type": "game",
       "name": {
-        "vi": "Phỏm (Tá lả)",
-        "en": "Phom (Ta La)"
+        "vi": "Phỏm Tá Lả Offline - Đánh Bài",
+        "en": "Phom Ta La: Offline Card Game"
       },
       "tagline": {
-        "vi": "Đánh bài Phỏm offline với 3 máy, chơi nhóm Wi-Fi và chế độ Bựa 18 kỹ năng.",
-        "en": "Offline Phom (Ta la) card game: Wi-Fi group play and 18-skill Silly Edition."
+        "vi": "Đánh bài Phỏm (Tá Lả) offline với 3 máy, chơi nhóm Wi-Fi và chế độ 18 kỹ năng.",
+        "en": "Offline Vietnamese Phom (Ta La) card game: bots, Wi-Fi group play & 18 skills."
       },
       "icon": "https://play-lh.googleusercontent.com/USFxkzFDbdmuyrtlrP6ASO3arHf88BUAM4JMeCLyEmOIk45A8mOLd8Q0xapFhtdIf2OvexoN-c8MWPsPbCnKcA=s256"
     },
     {
       "id": "com.henxui.mientayrivercrowd",
+      "type": "game",
       "name": {
-        "vi": "Đám đông bên bờ Sông",
-        "en": "River Crowd: Mekong Docks"
+        "vi": "Bến Xuồng Miền Tây - Giải Đố",
+        "en": "Boat Jam: Mekong Dock Puzzle"
       },
       "tagline": {
-        "vi": "Giải đố xuồng ghe miền Tây: chạm xuồng ra bến, xếp đủ khách, rời bến.",
-        "en": "Offline Mekong boat puzzle: tap boats to the dock, fill them, send them off."
+        "vi": "Giải đố xuồng ghe miền Tây offline: chạm xuồng ra bến, xếp đủ khách, rời bến.",
+        "en": "Offline river boat jam puzzle: tap boats to the dock, fill seats, clear the jam."
       },
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYh1jYDAiI3ZciC1Ht_wQFwTXARx7PHCnh98jd3LJulLJxFUixpftX82h_NvwlJ5SuWPjY0RSBiCgMw_R7YNhRUEGTxJD-S=s256"
     },
     {
       "id": "com.henxui.maubinh",
+      "type": "game",
       "name": {
-        "vi": "Mậu Binh - Xập Xám",
-        "en": "Mau Binh - 13 Card Game"
+        "vi": "Mậu Binh Xập Xám Offline",
+        "en": "Mau Binh: Offline 13-Card Game"
       },
       "tagline": {
-        "vi": "Mậu Binh Xập Xám offline: 36 màn, chơi với máy hoặc nhóm qua Wi-Fi.",
-        "en": "Mau Binh 13-card Chinese poker: 36 levels, vs bots or friends on Wi-Fi."
+        "vi": "Đánh bài Mậu Binh (Xập Xám) 13 lá offline: 36 màn, đấu máy hoặc nhóm Wi-Fi.",
+        "en": "Offline Mau Binh Chinese poker: 36 levels, play vs smart bots or Wi-Fi friends."
       },
       "icon": "https://play-lh.googleusercontent.com/RAsrY16D6vyPc394iGQIFWUQyuwLmJftE5Bf5Ex0uAV-xRveKecMc5n8TlrqztCNhPd1HjduoaUugsO5oWxg=s256"
     },
     {
       "id": "com.henxui.doimau",
+      "type": "game",
       "name": {
-        "vi": "Đổi Màu - Bài Hết Sạch",
-        "en": "Color Swap Card Game"
+        "vi": "Đổi Màu - Bài Hết Sạch Offline",
+        "en": "Color Swap: Offline Card Game"
       },
       "tagline": {
-        "vi": "Bài đổi màu: đánh hết bài trước, chơi với máy hoặc nhóm 8 người qua Wi-Fi.",
-        "en": "Match colors, empty your hand first. Play bots or 8 friends on local Wi-Fi."
+        "vi": "Đánh bài đổi màu offline với máy hoặc nhóm 8 người cùng Wi-Fi, không cần mạng.",
+        "en": "Match colors, empty your hand first. Play offline vs bots or 8 friends on Wi-Fi."
       },
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY__ATLNpGz3MVwbCqwBK3T0WXw-zw4IbZ1JSgIcXCrZf5vyKRbN8qU0zFtGz-62FFslcu44bG_awEf0U-8uDEFxDw2WBA=s256"
+      "icon": "https://play-lh.googleusercontent.com/TH0ynoO-OzUbRvzlaGqbBzgqYElH1WGWe0GnYBcfXvDIXAH7tQE-HQCcU3IqMRJui4rw23XyLFPjw7Ulz703=s256"
     },
     {
       "id": "com.henxui.covua",
+      "type": "game",
       "name": {
-        "vi": "Cờ Vua Henxui",
-        "en": "Chess Henxui"
+        "vi": "Cờ Vua Offline - Đấu 2 Người",
+        "en": "Chess Offline: Bots & Wi-Fi"
       },
       "tagline": {
-        "vi": "Cờ vua đấu với máy 4 mức hoặc với bạn cùng Wi-Fi, không cần Internet",
-        "en": "Play chess vs the bot or a friend on the same Wi-Fi, no Internet needed"
+        "vi": "Đánh cờ vua offline với máy 4 cấp độ hoặc đấu 2 người cùng Wi-Fi, không cần mạng",
+        "en": "Play classic chess offline vs 4 bot levels or 2 players on local Wi-Fi."
       },
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphazIdsbIDdyx-xV6jTG0eouMMtl77SydpFL3PdLhYNvNlnqtZZtlvdIw2txmTwk2AFBfGzSxCUNA5q8sULwZiU3JtkdDsnk=s256"
     },
@@ -118,7 +140,8 @@
         "vi": "Xếp gạch bông xưa vào lưới, xoá hàng cột, đổi nền nhà xưa tuỳ thích.",
         "en": "Block puzzle with old-house floor tiles. Clear rows, change themes."
       },
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb__ZdxVMPdXT-ypjmXocumb2XyvfKrLRdhmqZxT5g1LrlGwxOJL_kACR9L_Au8xiZPysBs-SwhRVczR3-cA36CtP1E3vQ=s256"
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb__ZdxVMPdXT-ypjmXocumb2XyvfKrLRdhmqZxT5g1LrlGwxOJL_kACR9L_Au8xiZPysBs-SwhRVczR3-cA36CtP1E3vQ=s256",
+      "type": "game"
     },
     {
       "id": "com.henxui.godayden",
@@ -130,7 +153,8 @@
         "vi": "Chạm dây đèn lồng để trượt ra khỏi bảng, không để bị chắn. Chơi offline.",
         "en": "Tap lantern strings to slide them off the board without being blocked."
       },
-      "icon": "https://play-lh.googleusercontent.com/nszJwI7N8ez8c0ldRGqkMN1mWMFw2SUDUT4A9A77tlxN1Zsp2PFV25k9TwZ4c9JD41-r3JnEN_yQVYgdIDkAQ1w=s256"
+      "icon": "https://play-lh.googleusercontent.com/nszJwI7N8ez8c0ldRGqkMN1mWMFw2SUDUT4A9A77tlxN1Zsp2PFV25k9TwZ4c9JD41-r3JnEN_yQVYgdIDkAQ1w=s256",
+      "type": "game"
     },
     {
       "id": "com.henxui.game2048",
@@ -142,7 +166,8 @@
         "vi": "Vuốt, gộp số, chạm tới 2048! Lưới 3×3 đến 6×6, chơi offline.",
         "en": "Swipe, merge numbers, reach 2048! Grids from 3x3 to 6x6, play offline."
       },
-      "icon": "https://play-lh.googleusercontent.com/TMuHLQF3YSgERdnEDqjedYZTQamauS_wDMs9B-GTAQ8DuLO4IWlGNSHvnowXWkY_K4SciLCgNCtyLHWORCJpUA=s256"
+      "icon": "https://play-lh.googleusercontent.com/TMuHLQF3YSgERdnEDqjedYZTQamauS_wDMs9B-GTAQ8DuLO4IWlGNSHvnowXWkY_K4SciLCgNCtyLHWORCJpUA=s256",
+      "type": "game"
     },
     {
       "id": "com.henxui.tienlenmiennam",
@@ -154,7 +179,8 @@
         "vi": "Tiến Lên Miền Nam: chơi với máy hoặc 2–4 điện thoại qua hotspot, xu ảo.",
         "en": "Tien Len vs bots or with 2–4 phones on one hotspot. Virtual coins only."
       },
-      "icon": "https://play-lh.googleusercontent.com/RiezZkKzfuEcikXsEu6s9uDVO1mYpFpDlgzpyJqEs_jgu2riVZL9LqKlQUoxN1pwRMVMiIOesd9TkMjBli1ASw=s256"
+      "icon": "https://play-lh.googleusercontent.com/RiezZkKzfuEcikXsEu6s9uDVO1mYpFpDlgzpyJqEs_jgu2riVZL9LqKlQUoxN1pwRMVMiIOesd9TkMjBli1ASw=s256",
+      "type": "game"
     }
   ]
 }
