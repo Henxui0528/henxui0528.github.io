@@ -167,7 +167,8 @@
         "en": "Swipe, merge numbers, reach 2048! Grids from 3x3 to 6x6, play offline."
       },
       "icon": "https://play-lh.googleusercontent.com/TMuHLQF3YSgERdnEDqjedYZTQamauS_wDMs9B-GTAQ8DuLO4IWlGNSHvnowXWkY_K4SciLCgNCtyLHWORCJpUA=s256",
-      "type": "game"
+      "type": "game",
+      "preview_video": "videos/com.henxui.game2048.mp4"
     },
     {
       "id": "com.henxui.tienlenmiennam",
@@ -180,7 +181,8 @@
         "en": "Tien Len vs bots or with 2–4 phones on one hotspot. Virtual coins only."
       },
       "icon": "https://play-lh.googleusercontent.com/RiezZkKzfuEcikXsEu6s9uDVO1mYpFpDlgzpyJqEs_jgu2riVZL9LqKlQUoxN1pwRMVMiIOesd9TkMjBli1ASw=s256",
-      "type": "game"
+      "type": "game",
+      "preview_video": "videos/com.henxui.tienlenmiennam.mp4"
     }
   ]
 }
