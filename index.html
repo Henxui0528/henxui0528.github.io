@@ -55,40 +55,50 @@
              color: var(--muted); font-size: .82rem; font-weight: 700; }
     .sec-note { margin: 0 0 12px; color: var(--muted); font-size: .85rem; }
 
-    /* Hover-expand gallery: hovered video cards grow wide & tall to show full portrait/landscape video uncropped */
-    .row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 14px; }
-    .card { flex: 1 1 230px; max-width: 100%; min-width: 0; background: var(--surface);
+    /* Equal-height 4-column shelf layout & zero-flicker side-by-side hover expansion */
+    .shelf { display: flex; flex-wrap: nowrap; gap: 16px; align-items: flex-start; margin-bottom: 16px; }
+    .card-spacer { flex: 1 1 0; min-width: 0; visibility: hidden; pointer-events: none;
+                   transition: flex-grow .32s cubic-bezier(.22,1,.36,1); }
+    .card { flex: 1 1 0; min-width: 0; height: 352px; background: var(--surface);
             border: 1px solid var(--border); border-radius: 18px; box-shadow: var(--shadow);
             overflow: hidden; display: flex; flex-direction: column; position: relative;
-            transition: flex-grow .35s ease, flex-basis .35s ease, opacity .25s ease, box-shadow .25s ease, border-color .25s ease; }
-    .media { position: relative; background: var(--surface-2); height: 150px; display: flex;
-             align-items: center; justify-content: center; overflow: hidden;
-             transition: height .35s ease, background .25s ease; }
+            transition: flex-grow .32s cubic-bezier(.22,1,.36,1), height .32s cubic-bezier(.22,1,.36,1), opacity .22s ease, border-color .2s ease, box-shadow .25s ease; }
+    .media { position: relative; background: var(--surface-2); height: 148px; width: 100%; flex-shrink: 0;
+             display: flex; align-items: center; justify-content: center; overflow: hidden;
+             transition: width .32s cubic-bezier(.22,1,.36,1), height .32s cubic-bezier(.22,1,.36,1), background .25s ease; }
     .media img.icon { width: 88px; height: 88px; border-radius: 20px; object-fit: cover; transition: opacity .2s ease; }
-    .media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 8px;
+    .media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 6px;
                    opacity: 0; transition: opacity .25s ease; background: #121212; }
-    .card.has-video.playing { border-color: var(--accent); box-shadow: 0 18px 40px rgba(0,0,0,.22); z-index: 4; }
-    .card.has-video.playing .media { height: min(68vh, 540px); background: #121212; }
+    .card.has-video.playing { border-color: var(--accent); box-shadow: 0 18px 40px rgba(0,0,0,.24); z-index: 4; }
+    .card.has-video.playing .media { height: min(65vh, 480px); background: #121212; }
     .card.playing .media video { opacity: 1; }
     .card.playing .media img.icon { opacity: 0; }
     .ribbon { position: absolute; top: 10px; left: 10px; z-index: 2; padding: 3px 10px; border-radius: 999px;
               background: var(--hot); color: #fff; font-size: .72rem; font-weight: 800; letter-spacing: .04em; }
-    .body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
-    .title-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-    .card h3 { margin: 0; font-size: 1rem; line-height: 1.3; }
-    .badge { font-size: .7rem; font-weight: 700; padding: 2px 8px; border-radius: 6px; text-transform: uppercase; }
+    .body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; min-width: 0; min-height: 0; }
+    .title-row { min-height: 42px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px; }
+    .card h3 { margin: 0; font-size: 1rem; line-height: 1.3; display: -webkit-box;
+               -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .badge { font-size: .7rem; font-weight: 700; padding: 2px 8px; border-radius: 6px; text-transform: uppercase; flex-shrink: 0; }
     .badge.game { background: var(--accent-soft); color: var(--accent); }
     .badge.app { background: var(--app-soft); color: var(--app); }
-    .tagline { margin: 0; color: var(--muted); font-size: .88rem; }
-    .links { display: flex; gap: 8px; margin-top: auto; }
+    .tagline { margin: 0; color: var(--muted); font-size: .88rem; line-height: 1.42;
+               display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    .links { display: flex; gap: 8px; margin-top: auto; padding-top: 6px; }
     .store { flex: 1; text-align: center; padding: 8px 10px; border-radius: 10px;
              background: var(--surface-2); border: 1px solid var(--border); font-size: .85rem; font-weight: 600; }
     .store:hover { border-color: var(--accent); }
 
-    @media (hover: hover) and (min-width: 760px) {
-      .row:has(.card.has-video.playing) .card:not(.playing) { flex-grow: .65; opacity: .72; }
-      .row .card.has-video.playing { flex: 2.2 1 320px; opacity: 1; }
+    @media (hover: hover) and (min-width: 960px) {
+      .shelf.has-playing .card:not(.playing),
+      .shelf.has-playing .card-spacer { flex-grow: .65; opacity: .74; }
+      .shelf.has-playing .card.has-video.playing { flex-grow: 2.05; height: 460px; flex-direction: row; opacity: 1; }
+      .shelf.has-playing .card.has-video.playing .media { width: 222px; height: 100%; }
+      .shelf.has-playing .card.has-video.playing .tagline { -webkit-line-clamp: 6; }
       .card:not(.has-video):hover { border-color: var(--accent); }
+    }
+    @media (max-width: 959px) {
+      .card.has-video.playing { height: auto; }
     }
     .empty { padding: 28px; text-align: center; color: var(--muted); background: var(--surface);
              border: 1px dashed var(--border); border-radius: 16px; }
@@ -186,11 +196,21 @@
         </div></article>`;
     }
 
+    const colsCount = () => window.innerWidth >= 960 ? 4 : window.innerWidth >= 600 ? 2 : 1;
+    let lastCols = colsCount();
+
     function section(title, list, note, tagFor) {
       if (!list.length) return "";
+      const cols = colsCount();
+      const shelves = [];
+      for (let i = 0; i < list.length; i += cols) {
+        const chunk = list.slice(i, i + cols);
+        let rowHtml = chunk.map(it => card(it, tagFor ? tagFor(it) : "")).join("");
+        for (let k = chunk.length; k < cols; k++) rowHtml += `<div class="card-spacer"></div>`;
+        shelves.push(`<div class="shelf">${rowHtml}</div>`);
+      }
       return `<section><div class="sec-head"><h2>${esc(title)}</h2><span class="count">${list.length}</span></div>
-        ${note ? `<p class="sec-note">${esc(note)}</p>` : ""}
-        <div class="row">${list.map(it => card(it, tagFor ? tagFor(it) : "")).join("")}</div></section>`;
+        ${note ? `<p class="sec-note">${esc(note)}</p>` : ""}${shelves.join("")}</section>`;
     }
 
     function render() {
@@ -213,29 +233,67 @@
     }
 
     function bindVideos() {
-      document.querySelectorAll(".card").forEach(c => {
-        const v = c.querySelector("video");
-        if (!v) return;
-        let leaveTimer = null;
-        const start = () => {
+      document.querySelectorAll(".shelf").forEach(shelf => {
+        let active = null, enterTimer = null, leaveTimer = null;
+        const clearTimers = () => {
+          if (enterTimer) { clearTimeout(enterTimer); enterTimer = null; }
           if (leaveTimer) { clearTimeout(leaveTimer); leaveTimer = null; }
+        };
+        const stopAll = () => {
+          clearTimers();
+          if (active) {
+            active.classList.remove("playing");
+            const pv = active.querySelector("video");
+            if (pv) pv.pause();
+            active = null;
+          }
+          shelf.classList.remove("has-playing");
+        };
+        const activate = c => {
+          clearTimers();
+          const v = c.querySelector("video");
+          if (!v) { stopAll(); return; }
+          if (active === c) return;
+          if (active) {
+            active.classList.remove("playing");
+            const pv = active.querySelector("video");
+            if (pv) pv.pause();
+          }
+          active = c;
           if (!v.src) v.src = v.dataset.src;
+          shelf.classList.add("has-playing");
           c.classList.add("playing");
           v.currentTime = 0;
           v.play().catch(() => {});
         };
-        const stopNow = () => { c.classList.remove("playing"); v.pause(); };
-        const stopSoon = () => {
-          if (leaveTimer) clearTimeout(leaveTimer);
-          leaveTimer = setTimeout(stopNow, 120);
-        };
-        c.addEventListener("mouseenter", start);
-        c.addEventListener("mouseleave", stopSoon);
-        c.addEventListener("focusin", start);
-        c.addEventListener("focusout", stopSoon);
-        c.addEventListener("touchstart", () => c.classList.contains("playing") ? stopNow() : start(), { passive: true });
+        shelf.querySelectorAll(".card").forEach(c => {
+          const hasVid = c.classList.contains("has-video");
+          c.addEventListener("mouseenter", () => {
+            if (leaveTimer) { clearTimeout(leaveTimer); leaveTimer = null; }
+            if (enterTimer) { clearTimeout(enterTimer); enterTimer = null; }
+            if (!hasVid) {
+              if (active) leaveTimer = setTimeout(stopAll, 150);
+              return;
+            }
+            if (active === c) return;
+            enterTimer = setTimeout(() => activate(c), active ? 140 : 170);
+          });
+          c.addEventListener("focusin", () => { if (hasVid) activate(c); else stopAll(); });
+          if (hasVid) {
+            c.addEventListener("touchstart", () => active === c ? stopAll() : activate(c), { passive: true });
+          }
+        });
+        shelf.addEventListener("mouseleave", () => {
+          if (enterTimer) { clearTimeout(enterTimer); enterTimer = null; }
+          leaveTimer = setTimeout(stopAll, 150);
+        });
       });
     }
+
+    window.addEventListener("resize", () => {
+      const c = colsCount();
+      if (c !== lastCols) { lastCols = c; render(); }
+    });
 
     document.getElementById("lang-btn").onclick = () => { lang = lang === "vi" ? "en" : "vi"; labels(); render(); };
     document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
