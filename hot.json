@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "hot": [
     {
-      "id": "com.henxui.vietnamquehuongtoi",
+      "id": "com.henxui.tienlenmiennam",
       "rank": 1,
       "badge": "hot"
     },
     {
-      "id": "com.henxui.tienlenmiennam",
+      "id": "com.henxui.vietnamquehuongtoi",
       "rank": 2,
       "badge": "hot"
     },
@@ -17,7 +17,7 @@
       "badge": "hot"
     },
     {
-      "id": "com.henxui.mientayrivercrowd",
+      "id": "com.henxui.cotuong",
       "rank": 4,
       "badge": "trending"
     }
