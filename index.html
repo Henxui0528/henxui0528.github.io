@@ -91,10 +91,16 @@
 
     @media (hover: hover) and (min-width: 960px) {
       .shelf.has-playing .card:not(.playing),
-      .shelf.has-playing .card-spacer { flex-grow: .65; opacity: .74; }
-      .shelf.has-playing .card.has-video.playing { flex-grow: 2.05; height: 460px; flex-direction: row; opacity: 1; }
-      .shelf.has-playing .card.has-video.playing .media { width: 222px; height: 100%; }
-      .shelf.has-playing .card.has-video.playing .tagline { -webkit-line-clamp: 6; }
+      .shelf.has-playing .card-spacer { flex-grow: .55; opacity: .72; }
+      .shelf.has-playing .card:not(.playing) .body { padding: 12px; }
+      .shelf.has-playing .card:not(.playing) h3 { font-size: .9rem; }
+      .shelf.has-playing .card:not(.playing) .tagline { -webkit-line-clamp: 2; font-size: .8rem; }
+
+      .shelf.has-playing .card.has-video.playing { flex-grow: 2.35; height: 720px; flex-direction: row; opacity: 1; }
+      .shelf.has-playing .card.has-video.playing .media { flex: 1 1 auto; width: auto; min-width: 0; height: 100%; background: #0d0d0d; }
+      .shelf.has-playing .card.has-video.playing .body { flex: 0 0 176px; width: 176px; padding: 16px 14px; border-left: 1px solid var(--border); }
+      .shelf.has-playing .card.has-video.playing .tagline { -webkit-line-clamp: 6; font-size: .84rem; }
+      .shelf.has-playing .card.has-video.playing .links { flex-direction: column; }
       .card:not(.has-video):hover { border-color: var(--accent); }
     }
     @media (max-width: 959px) {
