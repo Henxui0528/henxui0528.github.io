@@ -1,6 +1,19 @@
 {
   "games": [
     {
+      "id": "com.henxui.phom",
+      "type": "game",
+      "name": {
+        "vi": "Phỏm Tá Lả Offline - Đánh Bài",
+        "en": "Phom Ta La: Offline Card Game"
+      },
+      "tagline": {
+        "vi": "Đánh bài Phỏm (Tá Lả) offline với 3 máy, chơi nhóm Wi-Fi và chế độ 18 kỹ năng.",
+        "en": "Offline Vietnamese Phom (Ta La) card game: bots, Wi-Fi group play & 18 skills."
+      },
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaBJM4e9yzSkCADzvmNOVKREjJUIxSl5NtNsyMG0b1obgaj9X-q7NA6uPznKV56PynHGoV1-l_tGXbREKvFgvYb3PNPjl8=s256"
+    },
+    {
       "id": "com.henxui.uscitizenship",
       "type": "app",
       "name": {
@@ -68,19 +81,6 @@
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ-aiZbEDnSOPMY8hsioFEGLJamRZaHL4jRdo4URgKTfEtPW1zJ0zjbFcIyo6tsy8EmKmesQGd5wHb1IsC2m3gby1Wt5NE=s256"
     },
     {
-      "id": "com.henxui.phom",
-      "type": "game",
-      "name": {
-        "vi": "Phỏm Tá Lả Offline - Đánh Bài",
-        "en": "Phom Ta La: Offline Card Game"
-      },
-      "tagline": {
-        "vi": "Đánh bài Phỏm (Tá Lả) offline với 3 máy, chơi nhóm Wi-Fi và chế độ 18 kỹ năng.",
-        "en": "Offline Vietnamese Phom (Ta La) card game: bots, Wi-Fi group play & 18 skills."
-      },
-      "icon": "https://play-lh.googleusercontent.com/USFxkzFDbdmuyrtlrP6ASO3arHf88BUAM4JMeCLyEmOIk45A8mOLd8Q0xapFhtdIf2OvexoN-c8MWPsPbCnKcA=s256"
-    },
-    {
       "id": "com.henxui.mientayrivercrowd",
       "type": "game",
       "name": {
@@ -131,7 +131,7 @@
         "vi": "Đánh cờ vua offline với máy 4 cấp độ hoặc đấu 2 người cùng Wi-Fi, không cần mạng",
         "en": "Play classic chess offline vs 4 bot levels or 2 players on local Wi-Fi."
       },
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphazIdsbIDdyx-xV6jTG0eouMMtl77SydpFL3PdLhYNvNlnqtZZtlvdIw2txmTwk2AFBfGzSxCUNA5q8sULwZiU3JtkdDsnk=s256"
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaDtSllVE0t8XafRjDz0mHkfcX-nIUpfgdJO-CHU-02P9zctBRB-zkJZvoEZn0a3jQYhB1I0jBa0uzU2QUWC9s3cap5OA=s256"
     },
     {
       "id": "com.henxui.gachbongxep",
