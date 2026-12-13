@@ -15,6 +15,19 @@
       "preview_video": "videos/com.henxui.phom.mp4"
     },
     {
+      "id": "com.henxui.duabobaynui",
+      "type": "game",
+      "name": {
+        "vi": "Đua Bò Bảy Núi",
+        "en": "Bay Nui Ox Racing"
+      },
+      "tagline": {
+        "vi": "Đua bò miền Tây offline kịch tính: bứt tốc Vòng Thả, đua cùng bạn qua Wi-Fi.",
+        "en": "Offline Mekong ox racing arcade: pace the warm-up, unleash the sprint & Wi-Fi!"
+      },
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb1Bs6DeES_Up_dvDAdjNbxa1w4-GBaEG5QGSWFKzs8QtD_W30pnWqpRGpy-8V3VRLSuElfdzyOF7BnuY_SE4CUOVK-VwFS=s256"
+    },
+    {
       "id": "com.henxui.uscitizenship",
       "type": "app",
       "name": {
