@@ -69,9 +69,12 @@
     .media img.icon { width: 88px; height: 88px; border-radius: 20px; object-fit: cover; transition: opacity .2s ease; }
     .media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; padding: 0;
                    opacity: 0; transition: opacity .25s ease; background: #121212; }
-    .card.has-video.playing { border-color: var(--accent); box-shadow: 0 18px 40px rgba(0,0,0,.24); z-index: 4; }
-    .card.has-video.playing .media { height: min(65vh, 480px); background: #121212; }
-    .card.playing .media video { opacity: 1; }
+    .media img.preview-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 0;
+                             opacity: 0; transition: opacity .25s ease; background: #0d0d0d; }
+    .card.has-preview.playing { border-color: var(--accent); box-shadow: 0 18px 40px rgba(0,0,0,.24); z-index: 4; }
+    .card.has-preview.playing .media { height: min(65vh, 480px); background: #121212; }
+    .card.playing .media video,
+    .card.playing .media img.preview-img { opacity: 1; }
     .card.playing .media img.icon { opacity: 0; }
     .ribbon { position: absolute; top: 10px; left: 10px; z-index: 2; padding: 3px 10px; border-radius: 999px;
               background: var(--hot); color: #fff; font-size: .72rem; font-weight: 800; letter-spacing: .04em; }
@@ -79,7 +82,7 @@
                  padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,.22);
                  background: rgba(20,19,17,.78); color: #fff; font-size: .76rem; font-weight: 700; cursor: pointer;
                  backdrop-filter: blur(6px); }
-    .card.playing .sound-btn { display: inline-flex; }
+    .card.has-video.playing .sound-btn { display: inline-flex; }
     .body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; min-width: 0; min-height: 0; }
     .title-row { min-height: 42px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px; }
     .card h3 { margin: 0; font-size: 1rem; line-height: 1.3; display: -webkit-box;
@@ -101,16 +104,16 @@
       .shelf.has-playing .card:not(.playing) h3 { font-size: .9rem; }
       .shelf.has-playing .card:not(.playing) .tagline { -webkit-line-clamp: 2; font-size: .8rem; }
 
-      .shelf.has-playing .card.has-video.playing { flex-grow: 2.25; height: 720px; flex-direction: row; opacity: 1; }
-      .shelf.has-playing .card.has-video.playing .media { flex: 0 0 332px; width: 332px; aspect-ratio: 442 / 960; height: 100%; background: #0d0d0d; }
-      .shelf.has-playing .card.has-video.playing .body { flex: 1 1 176px; width: auto; min-width: 164px; padding: 16px 14px; border-left: 1px solid var(--border); }
-      .shelf.has-playing .card.has-video.playing .tagline { -webkit-line-clamp: 6; font-size: .84rem; }
-      .shelf.has-playing .card.has-video.playing .links { flex-direction: column; }
-      .card:not(.has-video):hover { border-color: var(--accent); }
+      .shelf.has-playing .card.has-preview.playing { flex-grow: 2.25; height: 720px; flex-direction: row; opacity: 1; }
+      .shelf.has-playing .card.has-preview.playing .media { flex: 0 0 332px; width: 332px; aspect-ratio: 442 / 960; height: 100%; background: #0d0d0d; }
+      .shelf.has-playing .card.has-preview.playing .body { flex: 1 1 176px; width: auto; min-width: 164px; padding: 16px 14px; border-left: 1px solid var(--border); }
+      .shelf.has-playing .card.has-preview.playing .tagline { -webkit-line-clamp: 6; font-size: .84rem; }
+      .shelf.has-playing .card.has-preview.playing .links { flex-direction: column; }
+      .card:not(.has-preview):hover { border-color: var(--accent); }
     }
     @media (max-width: 959px) {
-      .card.has-video.playing { height: auto; }
-      .card.has-video.playing .media { width: 100%; max-width: 332px; margin: 0 auto; aspect-ratio: 442 / 960; height: auto; }
+      .card.has-preview.playing { height: auto; }
+      .card.has-preview.playing .media { width: 100%; max-width: 332px; margin: 0 auto; aspect-ratio: 442 / 960; height: auto; }
     }
     .empty { padding: 28px; text-align: center; color: var(--muted); background: var(--surface);
              border: 1px dashed var(--border); border-radius: 16px; }
@@ -178,6 +181,7 @@
     const pick = (o, k) => !o ? "" : typeof o === "string" ? o : (o[k] || o.vi || o.en || "");
     const typeOf = it => ((it.type || "game").toLowerCase() === "app" ? "app" : "game");
     const safeVideo = u => (typeof u === "string" && /^(videos\/[\w.\-]+\.mp4|https:\/\/[^\s"'<>]+\.mp4)$/.test(u)) ? u : "";
+    const safeImage = u => (typeof u === "string" && /^(assets\/[\w.\-/]+\.(png|jpe?g|webp)|https:\/\/play-lh\.googleusercontent\.com\/[^\s"'<>]+)$/.test(u)) ? u : "";
 
     function labels() {
       const t = I18N[lang];
@@ -195,12 +199,16 @@
     function card(it, tag) {
       const t = I18N[lang], isApp = typeOf(it) === "app", name = pick(it.name, lang);
       const video = safeVideo(it.preview_video);
+      const previewImg = !video ? safeImage(it.preview_image) : "";
+      const hasPreview = !!(video || previewImg);
+      const cls = `card${hasPreview ? " has-preview" : ""}${video ? " has-video" : (previewImg ? " has-image" : "")}`;
       const ios = it.ios_id ? `<a class="store" href="https://apps.apple.com/app/id${encodeURIComponent(it.ios_id)}" target="_blank" rel="noopener">App Store</a>` : "";
       const ribbon = tag ? `<span class="ribbon">${esc(tag === "hot" ? t.hotTag : t.trendTag)}</span>` : "";
-      return `<article class="card${video ? " has-video" : ""}" data-video="${esc(video)}">
+      return `<article class="${cls}" data-video="${esc(video)}">
         <div class="media">${ribbon}
           ${it.icon ? `<img class="icon" src="${esc(it.icon)}" alt="${esc(name)}" loading="lazy">` : ""}
           ${video ? `<video loop playsinline preload="none" data-src="${esc(video)}"></video><button class="sound-btn" type="button" aria-label="Toggle sound"></button>` : ""}
+          ${previewImg ? `<img class="preview-img" data-src="${esc(previewImg)}" alt="${esc(name)}" loading="lazy">` : ""}
         </div>
         <div class="body">
           <div class="title-row"><h3>${esc(name)}</h3>
@@ -282,7 +290,8 @@
         const activate = c => {
           clearTimers();
           const v = c.querySelector("video");
-          if (!v) { stopAll(); return; }
+          const img = c.querySelector("img.preview-img");
+          if (!v && !img) { stopAll(); return; }
           if (active === c) return;
           if (active) {
             active.classList.remove("playing");
@@ -290,24 +299,28 @@
             if (pv) { pv.pause(); pv.muted = true; }
           }
           active = c;
-          if (!v.src) v.src = v.dataset.src;
           shelf.classList.add("has-playing");
           c.classList.add("playing");
-          v.volume = 0.85;
-          v.currentTime = 0;
-          v.muted = !soundWanted;
-          updateSoundBtn(c, v);
-          const p = v.play();
-          if (p && typeof p.then === "function") {
-            p.then(() => updateSoundBtn(c, v)).catch(() => {
-              v.muted = true;
-              updateSoundBtn(c, v);
-              v.play().catch(() => {});
-            });
+          if (v) {
+            if (!v.src) v.src = v.dataset.src;
+            v.volume = 0.85;
+            v.currentTime = 0;
+            v.muted = !soundWanted;
+            updateSoundBtn(c, v);
+            const p = v.play();
+            if (p && typeof p.then === "function") {
+              p.then(() => updateSoundBtn(c, v)).catch(() => {
+                v.muted = true;
+                updateSoundBtn(c, v);
+                v.play().catch(() => {});
+              });
+            }
+          } else if (img && !img.src) {
+            img.src = img.dataset.src;
           }
         };
         shelf.querySelectorAll(".card").forEach(c => {
-          const hasVid = c.classList.contains("has-video");
+          const hasVid = c.classList.contains("has-preview");
           const sbtn = c.querySelector(".sound-btn");
           if (sbtn) {
             sbtn.addEventListener("click", e => {
