@@ -15,6 +15,19 @@
       "preview_video": "videos/com.henxui.phom.mp4"
     },
     {
+      "id": "com.henxui.pokerholdem",
+      "type": "game",
+      "name": {
+        "vi": "Poker Texas Hold'em Offline",
+        "en": "Texas Hold'em Poker Offline"
+      },
+      "tagline": {
+        "vi": "Đánh bài Poker Texas Hold'em offline đấu máy thông minh, giải Sit & Go và Wi-Fi.",
+        "en": "Play Texas Hold'em Poker offline vs smart AI bots, Sit & Go, and local Wi-Fi."
+      },
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb38Og4ic1rVbUSxS25SjAbyu0jHFki_xAj1yZe-YxEA7Q6_B-69BYNoR0nauRVt8v7LAZLFyLlFH85q7GOCn_c8UqysrIp=s256"
+    },
+    {
       "id": "com.henxui.duabobaynui",
       "type": "game",
       "name": {
@@ -122,7 +135,7 @@
         "vi": "Đánh bài Mậu Binh (Xập Xám) 13 lá offline: 36 màn, đấu máy hoặc nhóm Wi-Fi.",
         "en": "Offline Mau Binh Chinese poker: 36 levels, play vs smart bots or Wi-Fi friends."
       },
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZtoC0TI2g9h7L-AKiUGz6fXaV0U6t6xocU0fLOkHfxh9XlP-vsLQByNgOz7xjj4J3cuOxsVX4oKKsuq5CHe6nWC6SHOVZk=s256",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZRALVLgevPHD4aJI1ipUH6f0h6LVLVm0mdNBCLfze5VdTjE6XH0bNCSuvxdgE-Jh60dQeABGF1yoj8maLoDgK1QHhknrk=s256",
       "preview_video": "videos/com.henxui.maubinh.mp4"
     },
     {
