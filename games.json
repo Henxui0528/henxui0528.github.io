@@ -26,8 +26,22 @@
         "vi": "Đánh bài Poker Texas Hold'em offline đấu máy thông minh, giải Sit & Go và Wi-Fi.",
         "en": "Play Texas Hold'em Poker offline vs smart AI bots, Sit & Go, and local Wi-Fi."
       },
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb38Og4ic1rVbUSxS25SjAbyu0jHFki_xAj1yZe-YxEA7Q6_B-69BYNoR0nauRVt8v7LAZLFyLlFH85q7GOCn_c8UqysrIp=s256",
-      "preview_image": "https://play-lh.googleusercontent.com/pcsb/AEecphbXwpbIV4T1GN2AfGMlGZ2X2Bk9qEwAW3frosahGuSveEqPA0rM5g25uUZPruIE7a71ksArLNF65g2YvLDPW_3X2HynZxQ=w720"
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbK7-569SAXlwaMBiRa985cehPwYmvftqK571--T76UB5xrwyJ48U4aYlK12FdKTtgbV0Fg70lA7OFrOpioUVuFIIUP9cA=s256",
+      "preview_image": "https://play-lh.googleusercontent.com/pcsb/AEecphYe0gprpE90mr2RqGKkzEoZpU0zV3wZfUa5VDng86qP3JxOcdVjSbNdTFTpoPpH-5RRrb9L2C4UVik0cdOWVGK2n7THqTc=w720"
+    },
+    {
+      "id": "com.henxui.cdlprep",
+      "type": "app",
+      "name": {
+        "vi": "Ôn Thi Bằng Lái Xe Tải CDL",
+        "en": "CDL Prep & Pre-Trip 2026"
+      },
+      "tagline": {
+        "vi": "Ôn thi CDL 50 bang Mỹ: 275 câu trắc nghiệm, Pre-Trip 7 bước & biển HazMat",
+        "en": "50-State CDL Practice, 7-Step Pre-Trip, Air Brakes & HazMat Placards Offline"
+      },
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYBEMvLWsy4pf7cVsCWdMmaw-56BlSBHjTzA2T-66qDgiay_sfSbksGGz9HlFF-uCwesZMohEwYegy1zAhctBkNgmhGTRI=s256",
+      "preview_image": "https://play-lh.googleusercontent.com/pcsb/AEecphZaU-sVSnZ0oIbf_1YB1s2P1a_0mLhzV5opMm8BQydXf5OuS3CevoebO2cq_DTraykNZ3h2niGJhsEL8GjTCAm-zj4coPLT=w720"
     },
     {
       "id": "com.henxui.duabobaynui",
