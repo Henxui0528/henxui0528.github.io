@@ -1,20 +1,6 @@
 {
   "games": [
     {
-      "id": "com.henxui.mecungbongtoi",
-      "type": "game",
-      "name": {
-        "vi": "Mê Cung Bóng Tối",
-        "en": "Fog Maze Escape"
-      },
-      "tagline": {
-        "vi": "Trượt một tay thoát mê cung sương mù, đập tường mở lối, chơi offline mọi lúc.",
-        "en": "One-hand offline fog maze puzzle: swipe, smash brick shortcuts, beat the clock."
-      },
-      "icon": "https://henxui0528.github.io/assets/me_cung_bong_toi/icon.png",
-      "preview_image": "https://henxui0528.github.io/assets/me_cung_bong_toi/preview.png"
-    },
-    {
       "id": "com.henxui.phom",
       "type": "game",
       "name": {
@@ -28,6 +14,20 @@
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaBJM4e9yzSkCADzvmNOVKREjJUIxSl5NtNsyMG0b1obgaj9X-q7NA6uPznKV56PynHGoV1-l_tGXbREKvFgvYb3PNPjl8=s256",
       "preview_image": "https://play-lh.googleusercontent.com/pcsb/AEecphaNBnKbK2-7J7AjRR0Vf8SYU0Q87cvXByrFGN7D9VywCBDmOl1Xf-egQkVs0551HjvPUVqAvMkP04XyfUTPChK9RibA60s=w720",
       "preview_video": "videos/com.henxui.phom.mp4"
+    },
+    {
+      "id": "com.henxui.mecungbongtoi",
+      "type": "game",
+      "name": {
+        "vi": "Mê Cung Bóng Tối",
+        "en": "Fog Maze Escape"
+      },
+      "tagline": {
+        "vi": "Trượt một tay thoát mê cung sương mù, đập tường mở lối, chơi offline mọi lúc.",
+        "en": "One-hand offline fog maze puzzle: swipe, smash brick shortcuts, beat the clock."
+      },
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha4bUlBz48F2zrg39NC7ySxh2Js6SuxNsWi761DAKY3Pqd1E6BDZSn9DWv8HjPMuGs1chep85mZ3mmSEz3uDg2c_XWkKXto=s256",
+      "preview_image": "https://play-lh.googleusercontent.com/pcsb/AEecphazj_WUwCNhpYztgeUCf0wMl8v4PZW9XXfNjdwe3491-2tnumNSYwFqDeoLSzAksSAJpngWI2k24knfWotuHgp08YkfLpU=w720"
     },
     {
       "id": "com.henxui.pokerholdem",
