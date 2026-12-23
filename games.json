@@ -27,7 +27,7 @@
         "en": "One-hand offline fog maze puzzle: swipe, smash brick shortcuts, beat the clock."
       },
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha4bUlBz48F2zrg39NC7ySxh2Js6SuxNsWi761DAKY3Pqd1E6BDZSn9DWv8HjPMuGs1chep85mZ3mmSEz3uDg2c_XWkKXto=s256",
-      "preview_image": "https://play-lh.googleusercontent.com/pcsb/AEecphazj_WUwCNhpYztgeUCf0wMl8v4PZW9XXfNjdwe3491-2tnumNSYwFqDeoLSzAksSAJpngWI2k24knfWotuHgp08YkfLpU=w720"
+      "preview_image": "https://play-lh.googleusercontent.com/pcsb/AEecphYCr9NFzJG7-7C7nCHBWiw1RcIqlpINdvYxz9NnBTxsQ5RMaG-OwLAdODjg6MJD9_UfDQHD_xTymZLPfVuxAe8FMyKC4lJM=w720"
     },
     {
       "id": "com.henxui.pokerholdem",
@@ -42,6 +42,20 @@
       },
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbK7-569SAXlwaMBiRa985cehPwYmvftqK571--T76UB5xrwyJ48U4aYlK12FdKTtgbV0Fg70lA7OFrOpioUVuFIIUP9cA=s256",
       "preview_image": "https://play-lh.googleusercontent.com/pcsb/AEecphYe0gprpE90mr2RqGKkzEoZpU0zV3wZfUa5VDng86qP3JxOcdVjSbNdTFTpoPpH-5RRrb9L2C4UVik0cdOWVGK2n7THqTc=w720"
+    },
+    {
+      "id": "com.henxui.xidzach",
+      "type": "game",
+      "name": {
+        "vi": "Xì Dách Offline",
+        "en": "Blackjack 21 & Xi Dzach"
+      },
+      "tagline": {
+        "vi": "Đánh Xì Dách Việt & Blackjack 21 offline, Làm Cái và chơi nhóm cùng Wi-Fi.",
+        "en": "Classic Blackjack 21 & Vietnamese Xi Dzach offline, Be Dealer, or local Wi-Fi."
+      },
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphalFZoIDLJSriGfYq-B1os8mCNfKQH4inI17LHdVFS4V8fUl9MT6fHbScBzinKp07n6hfgQJobJvao_oNG9ZKyLyhjBWQ2n=s256",
+      "preview_image": "https://play-lh.googleusercontent.com/pcsb/AEecphbegsVuA_wl1lt7SYVyRPn-tyXo1xAfJg3C48S1pJc_oGfMQzVCv8_BlIIAKFhUpnUHfhnEsVTyFGevKq_X8_RQshj_j5o=w720"
     },
     {
       "id": "com.henxui.cdlprep",
