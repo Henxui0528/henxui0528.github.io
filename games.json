@@ -16,6 +16,20 @@
       "preview_video": "videos/com.henxui.phom.mp4"
     },
     {
+      "id": "com.henxui.tacchienar",
+      "type": "game",
+      "name": {
+        "vi": "Tác Chiến AR",
+        "en": "AR Tactical Strike"
+      },
+      "tagline": {
+        "vi": "Bắn súng Camera AR với Bot AI ẩn nấp & đấu Wi-Fi LAN không cần Internet.",
+        "en": "Camera AR shooter with cover-seeking local AI bots & offline Wi-Fi LAN play."
+      },
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZou3k3RS_7lvExAws7WRL15ETpv8QOcuZ6rlulg5jG3ioiDm4r-aAhyrvXuHP2MIZkAqKmZ2GCSaEIbbgTXc21RqoyemY=s256",
+      "preview_image": "https://play-lh.googleusercontent.com/pcsb/AEecphaa13ElcE8K85sUaNU5iSQAT5atyIUpGbbWdyzb8cytDfyodVKLG2JZif3nHiXrjkeZbfFabZ4IqcVfRf8gb7_ps6d_Eqc=w720"
+    },
+    {
       "id": "com.henxui.mecungbongtoi",
       "type": "game",
       "name": {
@@ -113,7 +127,8 @@
       },
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYLexADZmla8x6_Il7uj8MHGEhgv0FQAiX_YPBNxuy47iIpzqgIpTJMZI7n510Trf2bbtSbk9rWmUL7IgsyOAW0RTamXFI=s256",
       "preview_image": "https://play-lh.googleusercontent.com/pcsb/AEecphaZ3b1Sdo_XYiurkzgdVPqZZIxQwoeZl7NP2Bnc7g7xKbKNUQXGOQKPB05pHfxihuL35FvoNXryVsgkyZTI7rvdIOk0ng=w720",
-      "preview_video": "videos/com.henxui.socanlua.mp4"
+      "preview_video": "videos/com.henxui.socanlua.mp4",
+      "ios_id": "6841541905"
     },
     {
       "id": "com.henxui.cotuong",
